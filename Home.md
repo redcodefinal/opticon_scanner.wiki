@@ -111,9 +111,9 @@ The Windows platform can be a bit more difficult to set up than Linux but, once 
 14. Gem should install without a hitch.
 15. Run ```irb```
 16. Type ```require 'opticon_scanner'```, this should produce no errors and return true.
-18. Type ```Opticon["######"].run :good_beep```, (put the devices serial number in for the #) you should hear the scanner with that serial number scanner beep
-19. Type ```Opticon["######"].run :trigger```, a scanner should light up and flash the reader
-20. Type ```Opticon.each {|n| n.run :trigger}```, all the scanners should light up.
+18. Type ```Opticon[###].run :good_beep```, (put the devices serial number in for the #) you should hear the scanner with that serial number scanner beep
+19. Type ```Opticon[###].run :trigger```, a scanner should light up and flash the reader
+20. Type ```Opticon.each { run :trigger }```, all the scanners should light up.
 21. Celebrate! You did it!
 
 ### Linux
