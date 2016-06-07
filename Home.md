@@ -56,7 +56,7 @@ A useful feature of ```opticon_scanner``` is the ability to massively refurbish 
 
 To search for scanners use ```Opticon.search``` which will start the process off finding scanners. It may be best to have other serial devices unplugged but, the gem should automatically know it's not a scanner based on responses. ```Opticon.search``` returns the number of scanners that are now in ```Opticon.scanners``` which is where all the scanners are kept. From here we can begin to invoke and set up ```OpticonRefurbisher```.
 
-For a good example of a refurb sheet visit [refurbs/eb09.rb](https://github.com/ExpoBadge/SCANFOB-RUBY/blob/master/refurbs/eb09.rb).
+For a good example of a refurb sheet visit [refurbs/defaults.rb](https://github.com/redcodefinal/opticon_scanner/blob/master/refurbs/defaults.rb).
 
 ### Basic layout
 ```ruby
