@@ -77,14 +77,14 @@ Examples:
 require 'opticon_scanner'
 
 # Refurb all units
-OpticonRefurbisher.run_all :eb09
+OpticonRefurbisher.run_all :defaults
 
 # Refurb one unit
-OpticonRefurbisher.run_on_sn "000698", :eb09
+OpticonRefurbisher.run_on_sn "000123", :defaults
 
 # Make a barcode sheet
 # returns and array of barcodes
-OpticonBarcodes.make_sheet :eb09
+OpticonBarcodes.make_sheet :defaults
 
 ```
 
