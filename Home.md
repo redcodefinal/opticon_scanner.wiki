@@ -105,7 +105,8 @@ The Windows platform can be a bit more difficult to set up than Linux but, once 
 9. cd into the source directory
 10. Run ```gem install bundle```. Bundle is your friend for installing all the dependencies you need.
 11. Once done you can then run ```bundle install```
-12. It will then install all the gems listed in the [Gemfile](https://github.com/ExpoBadge/SCANFOB-RUBY/blob/master/Gemfile).
+12. It will then install all the gems listed in the [Gemfile](https://github.com/redcodefinal/opticon_scanner/blob/master/Gemfile).
+13. Build the gem by using ```gem build opticon_scanner.spec```
 13. Now cd to the directory where you are keeping the opticon_scanner-x.x.xXXXXX.gem. Run ```gem install ./opticon_scanner-x.x.xXXXX.gem```
 14. Gem should install without a hitch.
 15. Run ```irb```
@@ -119,10 +120,11 @@ The Windows platform can be a bit more difficult to set up than Linux but, once 
 1. Install RVM
 2. gem install bundle
 3. bundle install
+4. gem build opticon_scanner.gemspec
 4. install the gem
-5. Change udev rules /lib/udev/rules.d/60-serial.rules and add ,MODE="0666" to the by-path lines
+5. run ```rvmsudo drivers/linux/enable_drivers.rb```
 5. rejoice, you did it.
 
 ## WebGUI
-The opticon_scanner gem has a GUI built on top of it using [Sinatra](http://sinatrarb.com). This GUI is useless right now but once it gains some features it will be a useful tool for quickly refurbishing via GUI instead of IRB. To install it, download the EBSRT repo and cd into it, run ```bundle install``` (You should already have bundle.) It should then install all the gems. For some strange reason Sinatra's ri docs take a long time to install. Once done, just open up your console, cd to the EBSRT directory, then run ```ruby main.rb```. The console should say something about Sinatra taking the stage. You can navigate to the WebGUI by opening up your browser and pointing it to localhost:8080. 
+The opticon_scanner gem has a GUI built on top of it using [Sinatra](http://sinatrarb.com). This GUI is useless right now but once it gains some features it will be a useful tool for quickly refurbishing via GUI instead of IRB. To install it, download the WebGUIrepo and cd into it, run ```bundle install``` (You should already have bundle.) It should then install all the gems. For some strange reason Sinatra's ri docs take a long time to install. Once done, just open up your console, cd to the WebGUI directory, then run ```ruby main.rb```. The console should say something about Sinatra taking the stage. You can navigate to the WebGUI by opening up your browser and pointing it to localhost:8080. 
 
